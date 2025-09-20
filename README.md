@@ -4,7 +4,7 @@ Sistema de evaluación automática (**Grader**) para ejercicios de computación 
 
 ## Instalación
 ```bash
-pip install git+https://github.com/tuusuario/qgrader.git
+pip install git+https://github.com/ui4054/graderAERtrainer.git
 ```
 
 ## Uso
